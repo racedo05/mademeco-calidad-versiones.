@@ -1,0 +1,53 @@
+{
+ "actualizado": "2026-12-05T12:04:39.494Z",
+ "versiones": [
+  {
+   "version": "2.15.2",
+   "build": "202612051204",
+   "date": "2026-12-05T12:04:02.000Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.15.2.zip",
+   "sha256": "ff91607d7dde242f6f385edd8bee4969ca22f40bc0c926a63939149e82026bca",
+   "bytes": 27308466,
+   "notes": [
+    "«No cumple» se puede desmarcar en la lista de pintura y en los demás procesos «marca solo lo que no cumple». Antes, al desmarcar, la pantalla fallaba en silencio y el criterio seguía marcado.",
+    "Sin buscador de criterios en el registro. Con el ancho de algunos equipos se dibujaba como una caja enorme y no aportaba.",
+    "Lista de pintura ordenada: filas parejas, y la severidad y el defecto quedan junto al criterio (en una línea), con el botón ✎ pequeño.",
+    "Foto del defecto flexible (Listas desplegables › «Foto del defecto al cerrar el registro»):",
+    "Foto de una vez: al aplicar el detalle de un «No cumple» en un registro nuevo, se abre la cámara para agregar la foto (casilla marcada por defecto; se puede quitar)."
+   ]
+  },
+  {
+   "version": "2.15.1",
+   "build": "202612041257",
+   "date": "2026-12-04T12:57:24.000Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.15.1.zip",
+   "sha256": "bf5911bfe64d5c3e72165720f34b5d0fca3da6838a0d8659a73da6820d5869b7",
+   "bytes": 27306627,
+   "notes": [
+    "Antes: la tarjeta podía decir «Enviado y verificado» y a la vez «última comprobación falló». La lectura de prueba se repetía solo cada 7 días (aunque hubiera fallado) y buscaba la copia en su ruta original, sin tener en cuenta que el cierre del mes la mueve al árbol por año y mes ni que «guardar las",
+    "Ahora la comprobación:",
+    "Botón «Comprobar ahora» en la tarjeta de la carpeta, y el motivo de la falla se muestra en la tarjeta (antes solo decía «falló»).",
+    "Avisos nuevos en la tarjeta y en Salud del sistema:",
+    "Pruebas: `scripts/tests/comprobacion-carpeta.test.mjs`. 191 pruebas en verde."
+   ]
+  },
+  {
+   "version": "2.15.0",
+   "build": "202612032321",
+   "date": "2026-12-03T23:21:27.000Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.15.0.zip",
+   "sha256": "2b2abe1fa5870c15f0b7bcdca6712b1e7630feef40cd529bba0a098b9019b89b",
+   "bytes": 27303026,
+   "notes": [
+    "Reloj de la NC (lista y ficha): generada, días abierta (calendario y hábiles), fecha compromiso (original y vigente), días que faltan o de atraso con semáforo, días en cerrarse.",
+    "Compromiso serio:",
+    "Plazos en días hábiles (`src/plant-calendar.mjs`): contención 1 día y análisis 3 días, de lunes a viernes sin festivos de Colombia (fijos, Ley Emiliani y Semana Santa).",
+    "Eficiencia (No conformidades › Eficiencia, con Excel), por responsable y por área: asignadas, cerradas, sin cerrar, atrasadas, % a tiempo, días de cierre, días de atraso, % reprogramadas, % eficaces, reaperturas, costo real y real contra estimado. Además, «Dónde se demora»: días hábiles promedio por",
+    "Eficacia confirmada: Calidad marca «Eficaz» o «No eficaz» con evidencia. «No eficaz» reabre la NC (vuelve a «En tratamiento») y conserva el historial y la firma anterior.",
+    "Acción correctiva con causa raíz: si todas las acciones son capacitar, reentrenar o tener cuidado, se avisa y no se cierra sin agregar una acción de método, herramienta, estándar o poka-yoke, o sin explicar por qué basta.",
+    "Escalamiento de avisos: el responsable recibe las NC por vencer y vencidas; el líder, todas las vencidas; gerencia, solo las que llevan 7 días o más de atraso.",
+    "Costo real de la NC (ficha › costos):"
+   ]
+  }
+ ]
+}
