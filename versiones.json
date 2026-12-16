@@ -1,0 +1,55 @@
+{
+ "actualizado": "2026-12-16T19:23:42.218Z",
+ "versiones": [
+  {
+   "version": "2.29.1",
+   "build": "202612151028",
+   "date": "2026-12-15T15:28:00.000Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.29.1.zip",
+   "sha256": "f8d3803e768c90b3ca9d95e762c1ee58681946cc3ce02831da181f923eb4161e",
+   "bytes": 27711050,
+   "notes": [
+    "Aviso en Inicio para administrador y gerente mientras la matriz esté pendiente: «Hay una matriz nueva de criterios de control», con «Revisar e importar» y «Ahora no» (oculta el aviso en esa sesión). Una vez importada, no vuelve a salir.",
+    "Botón «Matriz de control» dentro de la pestaña de criterios de las fichas Moldurera y Prensa (Pre) y Escuadradora (Esc).",
+    "Ruta liviana `GET /api/records/criteria-f1/status`. No cambia datos ni tablas; la importación sigue siendo un paso confirmado por una persona y se puede deshacer.",
+    "Medido en tableta (800 px) y PC (1280 px): botones del aviso de 48 px, importar desde el aviso deja el aviso fuera, 0 errores de página."
+   ]
+  },
+  {
+   "version": "2.29.0",
+   "build": "202612151028",
+   "date": "2026-12-15T15:28:00.000Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.29.0.zip",
+   "sha256": "a100db1380dfbcc7e71d774e7fa19efa985ba9f6a8d646a1b988c08e9edc5d89",
+   "bytes": 27520078,
+   "notes": [
+    "Matriz de control (Fase 1): 22 criterios CT (17 de Moldurera y Prensa, 5 de Escuadradora) con 32 códigos NC, más 11 controles sugeridos que se crean desactivados. Se importa desde Fichas de proceso → «Matriz de control» (administrador y gerente): vista previa, mapa viejo → nuevo editable, confirmaci",
+    "Convivir y migrar: los criterios viejos de Pre y Esc se desactivan con la marca «reemplazado por CT-…»; nunca se borran, y el historial sigue contando contra ellos. «Deshacer» los reactiva y desactiva los nuevos; volver a importar los reactiva. El proceso Pre se llama ahora «Moldurera y Prensa»; el ",
+    "No conformidad por código: al marcar ✗ en un criterio nuevo, el modal pide elegir el NC (un toque). Severidad y tipo se llenan solos desde el NC, se muestra «Debe cumplir…» y se anota el dato real («Qué se midió o vio»). La NC del registro lleva «CT-ESC-03 · NC-ESC-03 · … — dato, N u.».",
+    "Falla de origen previo: CT-ESC-01 ofrece los NC de Prensa y deja anotado el origen (Pre).",
+    "Quinto tipo de defecto «Documental / trazabilidad», con una sola lista para registro, NC y catálogo.",
+    "Compatibilidad: no hay tablas nuevas; todo vive en el detalle JSON del criterio y del registro, y los campos son opcionales. Registros, respaldos y reportes anteriores se leen igual y los dos motores se comportan igual.",
+    "Pruebas: `scripts/tests/criterios-f1.test.mjs` (códigos únicos, NC válidos, detalle estable, mapa completo, lista única de tipos). Prueba de extremo a extremo en tableta (800 px): importar, registro de Escuadradora con CT-ESC-03 no conforme, NC-ESC-03, foto, cierre y NC abierta con el código.",
+    "Guía para llevarlo a las demás áreas: `docs/GUIA-CRITERIOS-E-INSPECCIONES.md`."
+   ]
+  },
+  {
+   "version": "2.28.0",
+   "build": "202612151028",
+   "date": "2026-12-15T15:28:00.000Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.28.0.zip",
+   "sha256": "98f451d6840fa3a287a5167eb6b47dd817fdbca13d4033ae63d8548898a16c17",
+   "bytes": 27495324,
+   "notes": [
+    "Registro por pasos (diseño nuevo): una franja fija con Datos · Líneas · Criterios · Fotos · Cerrar. Cada paso se pone en verde cuando está completo y en amarillo cuando falta algo; al tocarlo, la pantalla va a esa parte. Turno y área se eligen con botones grandes, y los contadores de unidades miden ",
+    "«Este registro» junto a «Cerrar registro»: avisa antes de cerrar si falta el área, el N° del pedido, las unidades, el proceso, el criterio no cumplido o la foto de una línea no conforme. Coincide con las revisiones que la app ya hace al guardar, que no cambian, como tampoco la forma de guardar.",
+    "Folios y papelera abre en el libro: una franja con folios usados, vigentes, anulados, en papelera y huecos, y una tabla con los últimos 30 folios (folio, fecha, pedido, estado con punto, motivo). Al tocar una fila se abre el registro, y si el folio está en la papelera, se restaura desde la misma fil",
+    "No conformidades, una fila por caso: caso y pedido, responsable con su estado (punto y palabra) y la etapa con su barra de 6 pasos, en vez de tarjetas. A 1280 px, la pantalla pasa de 3 077 a 2 068 px de alto y las pastillas de color de 44 a 4.",
+    "«Hoy en la planta» en el menú lateral: registros, conformidad y NC sin cerrar de hoy. Sale de las mismas cifras del Resumen (como mucho una consulta por minuto, unos 14 ms) y al tocarla abre el Resumen.",
+    "Tableta: en Registro, Folios y No conformidades, 0 controles de menos de 48 px (antes 21, 6 y 48) y 0 textos cortados.",
+    "Diseño clásico intacto: todo lo anterior aplica solo con el diseño nuevo. Con «Clásico», la app se ve igual que en la 2.27: en la red de vista, 108 de 116 vistas quedan idénticas, y las otras 8 (Bitácora y Hoja de ruta) solo cambian por contenido.",
+    "Costo: el Nuevo registro es unos 180 px más alto (franja de pasos y botones de área). La meta de bajar de 1 500 px queda para cuando el formulario se divida en pasos de verdad. El arranque en tableta simulada sigue en 5,1 s (presupuesto: 8 s) y la prueba de pantallas sigue sin fallas (66 revisiones)"
+   ]
+  }
+ ]
+}
