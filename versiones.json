@@ -1,6 +1,19 @@
 {
- "actualizado": "2026-12-21T17:42:31.771Z",
+ "actualizado": "2026-12-21T19:47:15.942Z",
  "versiones": [
+  {
+   "version": "2.30.3",
+   "build": "202612211709",
+   "date": "2026-12-21T19:47:15.942Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.30.3.zip",
+   "sha256": "77e7c5fd2340b87c4727aced690275951708726a79d4edbd981ae1094cbf6f99",
+   "bytes": 27735858,
+   "notes": [
+    "Aviso «Falta reiniciar» con botón cuando la versión nueva ya está en el equipo.",
+    "Al reiniciar se ve el avance y la pantalla se recarga sola.",
+    "El centro de actualizaciones muestra la versión en funcionamiento, la publicada y qué trae cada una."
+   ]
+  },
   {
    "version": "2.30.2",
    "build": "202612211709",
@@ -35,20 +48,6 @@
     "Líder y suplente: la lista solo ofrece personal de producción y muestra dónde ya lidera cada persona («ya es líder de…»). Cada cambio queda en un historial (quién, cuándo, de quién a quién) visible en la ventana del área.",
     "Estado del pedido coherente: «Inspección incompleta» en vez de «Sin inspeccionar» cuando hay unidades revisadas; el próximo paso ya no dice «Listo para despacho» si la calidad no lo está; la tarjeta separa «sin inspeccionar» de «incompletos».",
     "Aviso de exceso de unidades: por hija y por área y proceso (la misma pieza pasa por varios procesos, eso no cuenta), con o sin ruta definida; en la Cartera y en la Ficha del pedido."
-   ]
-  },
-  {
-   "version": "2.29.1",
-   "build": "202612151028",
-   "date": "2026-12-15T15:28:00.000Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.29.1.zip",
-   "sha256": "f8d3803e768c90b3ca9d95e762c1ee58681946cc3ce02831da181f923eb4161e",
-   "bytes": 27711050,
-   "notes": [
-    "Aviso en Inicio para administrador y gerente mientras la matriz esté pendiente: «Hay una matriz nueva de criterios de control», con «Revisar e importar» y «Ahora no» (oculta el aviso en esa sesión). Una vez importada, no vuelve a salir.",
-    "Botón «Matriz de control» dentro de la pestaña de criterios de las fichas Moldurera y Prensa (Pre) y Escuadradora (Esc).",
-    "Ruta liviana `GET /api/records/criteria-f1/status`. No cambia datos ni tablas; la importación sigue siendo un paso confirmado por una persona y se puede deshacer.",
-    "Medido en tableta (800 px) y PC (1280 px): botones del aviso de 48 px, importar desde el aviso deja el aviso fuera, 0 errores de página."
    ]
   }
  ]
