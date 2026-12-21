@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-21T16:28:36.215Z",
+ "actualizado": "2026-12-21T17:42:31.771Z",
  "versiones": [
+  {
+   "version": "2.30.2",
+   "build": "202612211709",
+   "date": "2026-12-21T17:09:35.435Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.30.2.zip",
+   "sha256": "56b7c5318f09d5644ed79f7100890f7798ca33cae53d414d9868416c08cd779d",
+   "bytes": 27732332,
+   "notes": [
+    "Si GitHub no responde o el canal está desactivado, el servidor busca la versión nueva en la carpeta update, al lado de la carpeta de la app (por ejemplo `C:\\\\Mademeco\\\\update` si la app está en `C:\\\\Mademeco\\\\ControlCalidad`). La crea si no existe; otra ubicación con `MM_UPDATE_DIR`.",
+    "Mismo camino de siempre: exige la firma y ensaya sobre una copia de los datos; nunca instala solo. El ZIP original no se toca.",
+    "Un archivo rechazado (a medio copiar, dañado o sin firma) no se vuelve a procesar mientras no cambie, y el motivo se ve en Actualizaciones › Firma y canal.",
+    "Funciona en instalaciones que ya tengan esta versión o una posterior.",
+    "En el nuevo registro, Turno y Área vuelven a ser listas desplegables: el diseño nuevo las mostraba como botones. Proceso ya era una lista. No cambia cómo se guarda.",
+    "Se corrige de paso un error silencioso al final de la capa de pasos (una variable que no existía).",
+    "Rutas para quien registra: el inspector (y los perfiles sin «Pedidos») recibía 403 al leer las rutas de trabajo y la app usaba sin avisar las de fábrica. Ahora las lee con «Registro de inspección · Ver»; cambiarlas sigue pidiendo «Pedidos · Modificar».",
+    "Descargas con permiso (seguridad): el Inspector podía descargar líneas, registros, no conformidades y acciones desde `/api/exports` porque la regla no exigía «Exportar datos». Ahora la exige; el menú oculta «Exportar datos» a quien no la tiene. Barrido de 18 rutas de descarga contra los 6 perfiles."
+   ]
+  },
   {
    "version": "2.30.1",
    "build": "202612211621",
@@ -31,24 +49,6 @@
     "Botón «Matriz de control» dentro de la pestaña de criterios de las fichas Moldurera y Prensa (Pre) y Escuadradora (Esc).",
     "Ruta liviana `GET /api/records/criteria-f1/status`. No cambia datos ni tablas; la importación sigue siendo un paso confirmado por una persona y se puede deshacer.",
     "Medido en tableta (800 px) y PC (1280 px): botones del aviso de 48 px, importar desde el aviso deja el aviso fuera, 0 errores de página."
-   ]
-  },
-  {
-   "version": "2.29.0",
-   "build": "202612151028",
-   "date": "2026-12-15T15:28:00.000Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.29.0.zip",
-   "sha256": "a100db1380dfbcc7e71d774e7fa19efa985ba9f6a8d646a1b988c08e9edc5d89",
-   "bytes": 27520078,
-   "notes": [
-    "Matriz de control (Fase 1): 22 criterios CT (17 de Moldurera y Prensa, 5 de Escuadradora) con 32 códigos NC, más 11 controles sugeridos que se crean desactivados. Se importa desde Fichas de proceso → «Matriz de control» (administrador y gerente): vista previa, mapa viejo → nuevo editable, confirmaci",
-    "Convivir y migrar: los criterios viejos de Pre y Esc se desactivan con la marca «reemplazado por CT-…»; nunca se borran, y el historial sigue contando contra ellos. «Deshacer» los reactiva y desactiva los nuevos; volver a importar los reactiva. El proceso Pre se llama ahora «Moldurera y Prensa»; el ",
-    "No conformidad por código: al marcar ✗ en un criterio nuevo, el modal pide elegir el NC (un toque). Severidad y tipo se llenan solos desde el NC, se muestra «Debe cumplir…» y se anota el dato real («Qué se midió o vio»). La NC del registro lleva «CT-ESC-03 · NC-ESC-03 · … — dato, N u.».",
-    "Falla de origen previo: CT-ESC-01 ofrece los NC de Prensa y deja anotado el origen (Pre).",
-    "Quinto tipo de defecto «Documental / trazabilidad», con una sola lista para registro, NC y catálogo.",
-    "Compatibilidad: no hay tablas nuevas; todo vive en el detalle JSON del criterio y del registro, y los campos son opcionales. Registros, respaldos y reportes anteriores se leen igual y los dos motores se comportan igual.",
-    "Pruebas: `scripts/tests/criterios-f1.test.mjs` (códigos únicos, NC válidos, detalle estable, mapa completo, lista única de tipos). Prueba de extremo a extremo en tableta (800 px): importar, registro de Escuadradora con CT-ESC-03 no conforme, NC-ESC-03, foto, cierre y NC abierta con el código.",
-    "Guía para llevarlo a las demás áreas: `docs/GUIA-CRITERIOS-E-INSPECCIONES.md`."
    ]
   }
  ]
