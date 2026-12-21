@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-16T19:23:42.218Z",
+ "actualizado": "2026-12-21T16:28:36.215Z",
  "versiones": [
+  {
+   "version": "2.30.1",
+   "build": "202612211621",
+   "date": "2026-12-21T16:21:50.508Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.30.1.zip",
+   "sha256": "ebd4796cd843c7d300a93100c8f8a410ce570dd9ac1f8b2d2ac17a1c71d529a3",
+   "bytes": 27727581,
+   "notes": [
+    "En el nuevo registro, Turno y Área vuelven a ser listas desplegables: el diseño nuevo las mostraba como botones. Proceso ya era una lista. No cambia cómo se guarda.",
+    "Se corrige de paso un error silencioso al final de la capa de pasos (una variable que no existía).",
+    "Rutas para quien registra: el inspector (y los perfiles sin «Pedidos») recibía 403 al leer las rutas de trabajo y la app usaba sin avisar las de fábrica. Ahora las lee con «Registro de inspección · Ver»; cambiarlas sigue pidiendo «Pedidos · Modificar».",
+    "Descargas con permiso (seguridad): el Inspector podía descargar líneas, registros, no conformidades y acciones desde `/api/exports` porque la regla no exigía «Exportar datos». Ahora la exige; el menú oculta «Exportar datos» a quien no la tiene. Barrido de 18 rutas de descarga contra los 6 perfiles.",
+    "Personal sin cuentas: las cuentas de administración, gerencia, líder de calidad, inspección y consulta ya no cuentan ni se listan como operarios; tampoco las personas sin área. El resumen y las áreas coinciden. Sin migración: se calcula desde las cuentas.",
+    "Líder y suplente: la lista solo ofrece personal de producción y muestra dónde ya lidera cada persona («ya es líder de…»). Cada cambio queda en un historial (quién, cuándo, de quién a quién) visible en la ventana del área.",
+    "Estado del pedido coherente: «Inspección incompleta» en vez de «Sin inspeccionar» cuando hay unidades revisadas; el próximo paso ya no dice «Listo para despacho» si la calidad no lo está; la tarjeta separa «sin inspeccionar» de «incompletos».",
+    "Aviso de exceso de unidades: por hija y por área y proceso (la misma pieza pasa por varios procesos, eso no cuenta), con o sin ruta definida; en la Cartera y en la Ficha del pedido."
+   ]
+  },
   {
    "version": "2.29.1",
    "build": "202612151028",
@@ -31,24 +49,6 @@
     "Compatibilidad: no hay tablas nuevas; todo vive en el detalle JSON del criterio y del registro, y los campos son opcionales. Registros, respaldos y reportes anteriores se leen igual y los dos motores se comportan igual.",
     "Pruebas: `scripts/tests/criterios-f1.test.mjs` (códigos únicos, NC válidos, detalle estable, mapa completo, lista única de tipos). Prueba de extremo a extremo en tableta (800 px): importar, registro de Escuadradora con CT-ESC-03 no conforme, NC-ESC-03, foto, cierre y NC abierta con el código.",
     "Guía para llevarlo a las demás áreas: `docs/GUIA-CRITERIOS-E-INSPECCIONES.md`."
-   ]
-  },
-  {
-   "version": "2.28.0",
-   "build": "202612151028",
-   "date": "2026-12-15T15:28:00.000Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.28.0.zip",
-   "sha256": "98f451d6840fa3a287a5167eb6b47dd817fdbca13d4033ae63d8548898a16c17",
-   "bytes": 27495324,
-   "notes": [
-    "Registro por pasos (diseño nuevo): una franja fija con Datos · Líneas · Criterios · Fotos · Cerrar. Cada paso se pone en verde cuando está completo y en amarillo cuando falta algo; al tocarlo, la pantalla va a esa parte. Turno y área se eligen con botones grandes, y los contadores de unidades miden ",
-    "«Este registro» junto a «Cerrar registro»: avisa antes de cerrar si falta el área, el N° del pedido, las unidades, el proceso, el criterio no cumplido o la foto de una línea no conforme. Coincide con las revisiones que la app ya hace al guardar, que no cambian, como tampoco la forma de guardar.",
-    "Folios y papelera abre en el libro: una franja con folios usados, vigentes, anulados, en papelera y huecos, y una tabla con los últimos 30 folios (folio, fecha, pedido, estado con punto, motivo). Al tocar una fila se abre el registro, y si el folio está en la papelera, se restaura desde la misma fil",
-    "No conformidades, una fila por caso: caso y pedido, responsable con su estado (punto y palabra) y la etapa con su barra de 6 pasos, en vez de tarjetas. A 1280 px, la pantalla pasa de 3 077 a 2 068 px de alto y las pastillas de color de 44 a 4.",
-    "«Hoy en la planta» en el menú lateral: registros, conformidad y NC sin cerrar de hoy. Sale de las mismas cifras del Resumen (como mucho una consulta por minuto, unos 14 ms) y al tocarla abre el Resumen.",
-    "Tableta: en Registro, Folios y No conformidades, 0 controles de menos de 48 px (antes 21, 6 y 48) y 0 textos cortados.",
-    "Diseño clásico intacto: todo lo anterior aplica solo con el diseño nuevo. Con «Clásico», la app se ve igual que en la 2.27: en la red de vista, 108 de 116 vistas quedan idénticas, y las otras 8 (Bitácora y Hoja de ruta) solo cambian por contenido.",
-    "Costo: el Nuevo registro es unos 180 px más alto (franja de pasos y botones de área). La meta de bajar de 1 500 px queda para cuando el formulario se divida en pasos de verdad. El arranque en tableta simulada sigue en 5,1 s (presupuesto: 8 s) y la prueba de pantallas sigue sin fallas (66 revisiones)"
    ]
   }
  ]
