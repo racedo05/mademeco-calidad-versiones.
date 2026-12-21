@@ -1,6 +1,18 @@
 {
- "actualizado": "2026-12-21T19:47:15.942Z",
+ "actualizado": "2026-12-21T20:08:44.059Z",
  "versiones": [
+  {
+   "version": "2.30.4",
+   "build": "202612211709",
+   "date": "2026-12-21T20:08:44.059Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.30.4.zip",
+   "sha256": "b4423bdeada140c256a4f2e7dce0ccbcc7256a19bf84cf61ad5b3f62888e2520",
+   "bytes": 27736840,
+   "notes": [
+    "En «Firma y canal» la versión instalada ya dice «Al día».",
+    "El texto de la carpeta update ya no sale cortado."
+   ]
+  },
   {
    "version": "2.30.3",
    "build": "202612211709",
@@ -30,24 +42,6 @@
     "Se corrige de paso un error silencioso al final de la capa de pasos (una variable que no existía).",
     "Rutas para quien registra: el inspector (y los perfiles sin «Pedidos») recibía 403 al leer las rutas de trabajo y la app usaba sin avisar las de fábrica. Ahora las lee con «Registro de inspección · Ver»; cambiarlas sigue pidiendo «Pedidos · Modificar».",
     "Descargas con permiso (seguridad): el Inspector podía descargar líneas, registros, no conformidades y acciones desde `/api/exports` porque la regla no exigía «Exportar datos». Ahora la exige; el menú oculta «Exportar datos» a quien no la tiene. Barrido de 18 rutas de descarga contra los 6 perfiles."
-   ]
-  },
-  {
-   "version": "2.30.1",
-   "build": "202612211621",
-   "date": "2026-12-21T16:21:50.508Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.30.1.zip",
-   "sha256": "ebd4796cd843c7d300a93100c8f8a410ce570dd9ac1f8b2d2ac17a1c71d529a3",
-   "bytes": 27727581,
-   "notes": [
-    "En el nuevo registro, Turno y Área vuelven a ser listas desplegables: el diseño nuevo las mostraba como botones. Proceso ya era una lista. No cambia cómo se guarda.",
-    "Se corrige de paso un error silencioso al final de la capa de pasos (una variable que no existía).",
-    "Rutas para quien registra: el inspector (y los perfiles sin «Pedidos») recibía 403 al leer las rutas de trabajo y la app usaba sin avisar las de fábrica. Ahora las lee con «Registro de inspección · Ver»; cambiarlas sigue pidiendo «Pedidos · Modificar».",
-    "Descargas con permiso (seguridad): el Inspector podía descargar líneas, registros, no conformidades y acciones desde `/api/exports` porque la regla no exigía «Exportar datos». Ahora la exige; el menú oculta «Exportar datos» a quien no la tiene. Barrido de 18 rutas de descarga contra los 6 perfiles.",
-    "Personal sin cuentas: las cuentas de administración, gerencia, líder de calidad, inspección y consulta ya no cuentan ni se listan como operarios; tampoco las personas sin área. El resumen y las áreas coinciden. Sin migración: se calcula desde las cuentas.",
-    "Líder y suplente: la lista solo ofrece personal de producción y muestra dónde ya lidera cada persona («ya es líder de…»). Cada cambio queda en un historial (quién, cuándo, de quién a quién) visible en la ventana del área.",
-    "Estado del pedido coherente: «Inspección incompleta» en vez de «Sin inspeccionar» cuando hay unidades revisadas; el próximo paso ya no dice «Listo para despacho» si la calidad no lo está; la tarjeta separa «sin inspeccionar» de «incompletos».",
-    "Aviso de exceso de unidades: por hija y por área y proceso (la misma pieza pasa por varios procesos, eso no cuenta), con o sin ruta definida; en la Cartera y en la Ficha del pedido."
    ]
   }
  ]
