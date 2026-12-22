@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-22T14:25:23.885Z",
+ "actualizado": "2026-12-22T15:21:52.803Z",
  "versiones": [
+  {
+   "version": "2.30.6",
+   "build": "202612211709",
+   "date": "2026-12-22T15:21:52.803Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.30.6.zip",
+   "sha256": "400c1ea9857ec71015f9d57b594770c26d62b26d81721b692c69a6bdc4751eee",
+   "bytes": 24413362,
+   "notes": [
+    "Se actualiza una librería interna (unzipper) por un aviso de seguridad; sin cambios en pantallas ni datos."
+   ]
+  },
   {
    "version": "2.30.5",
    "build": "202612211709",
@@ -25,19 +36,6 @@
    "notes": [
     "En «Firma y canal» la versión instalada ya dice «Al día».",
     "El texto de la carpeta update ya no sale cortado."
-   ]
-  },
-  {
-   "version": "2.30.3",
-   "build": "202612211709",
-   "date": "2026-12-21T19:47:15.942Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.30.3.zip",
-   "sha256": "77e7c5fd2340b87c4727aced690275951708726a79d4edbd981ae1094cbf6f99",
-   "bytes": 27735858,
-   "notes": [
-    "Aviso «Falta reiniciar» con botón cuando la versión nueva ya está en el equipo.",
-    "Al reiniciar se ve el avance y la pantalla se recarga sola.",
-    "El centro de actualizaciones muestra la versión en funcionamiento, la publicada y qué trae cada una."
    ]
   }
  ]
