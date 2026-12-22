@@ -1,6 +1,19 @@
 {
- "actualizado": "2026-12-22T18:50:56.584Z",
+ "actualizado": "2026-12-22T19:28:04.836Z",
  "versiones": [
+  {
+   "version": "2.32.0",
+   "build": "202612211709",
+   "date": "2026-12-22T19:28:04.836Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.32.0.zip",
+   "sha256": "ac36b7e4be4684f73185c29f527af661625e93336357c310c6b78a954e3a7063",
+   "bytes": 24426000,
+   "notes": [
+    "En el ingreso, el usuario de planta se elige de una lista con su nombre; administración elige «Otro usuario» y escribe el suyo.",
+    "La contraseña de las cuentas de planta pide mínimo 5 caracteres; gestión sigue con claves largas.",
+    "El administrador puede ocultar la lista en Configuración → Seguridad."
+   ]
+  },
   {
    "version": "2.31.2",
    "build": "202612211709",
@@ -23,20 +36,6 @@
    "notes": [
     "En la Cartera de pedidos el filtro «Conformes» ahora dice «Conformes (por liberar)», igual que las filas.",
     "La tarjeta «Listos para despacho» aclara que exige la liberación de calidad."
-   ]
-  },
-  {
-   "version": "2.31.0",
-   "build": "202612211709",
-   "date": "2026-12-22T17:09:00.535Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.31.0.zip",
-   "sha256": "4e022e4c01b5832b0c15eb39fa456e934473d2da28f86278c30daf182ecce5d5",
-   "bytes": 24420252,
-   "notes": [
-    "Cartera, Ficha y Despachos ya dicen lo mismo de cada pedido: un solo estado (sin inspeccionar, incompleta, no conforme, por liberar, liberada, despachada).",
-    "«Despachadas» cuenta solo lo realmente despachado; lo planificado aparece como «en preparación».",
-    "«Listo para despacho» exige la liberación de calidad de todas las hijas.",
-    "Nueva prueba que cruza las tres pantallas."
    ]
   }
  ]
