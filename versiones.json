@@ -1,6 +1,18 @@
 {
- "actualizado": "2026-12-22T17:09:00.535Z",
+ "actualizado": "2026-12-22T17:59:58.179Z",
  "versiones": [
+  {
+   "version": "2.31.1",
+   "build": "202612211709",
+   "date": "2026-12-22T17:59:58.179Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.31.1.zip",
+   "sha256": "8503d4c014eea6fe269ba0dbdfe8da0d1d7f0f8a0004c71dab8fb2298c20ddcf",
+   "bytes": 24420393,
+   "notes": [
+    "En la Cartera de pedidos el filtro «Conformes» ahora dice «Conformes (por liberar)», igual que las filas.",
+    "La tarjeta «Listos para despacho» aclara que exige la liberación de calidad."
+   ]
+  },
   {
    "version": "2.31.0",
    "build": "202612211709",
@@ -24,20 +36,6 @@
    "bytes": 24413362,
    "notes": [
     "Se actualiza una librería interna (unzipper) por un aviso de seguridad; sin cambios en pantallas ni datos."
-   ]
-  },
-  {
-   "version": "2.30.5",
-   "build": "202612211709",
-   "date": "2026-12-22T14:25:23.885Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.30.5.zip",
-   "sha256": "6f276cc24d30373ee19678393bbd2a56ba93a5dd48f77e4867e149ea7df4afef",
-   "bytes": 27740751,
-   "notes": [
-    "En el registro, «Tipo de producto» ahora es «Componente» y el botón «Otro componente» suma otro a la misma hija.",
-    "Ya no sale el aviso de repetido cuando cambia la parte del marco o el sentido.",
-    "«30 días», «90 días», «Toda la planta» y varios encabezados ya no se parten en dos líneas.",
-    "Las gráficas «Tus últimos 7 días» y «Tendencia diaria» del inspector explican qué dicen hoy."
    ]
   }
  ]
