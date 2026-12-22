@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-21T20:08:44.059Z",
+ "actualizado": "2026-12-22T14:25:23.885Z",
  "versiones": [
+  {
+   "version": "2.30.5",
+   "build": "202612211709",
+   "date": "2026-12-22T14:25:23.885Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.30.5.zip",
+   "sha256": "6f276cc24d30373ee19678393bbd2a56ba93a5dd48f77e4867e149ea7df4afef",
+   "bytes": 27740751,
+   "notes": [
+    "En el registro, «Tipo de producto» ahora es «Componente» y el botón «Otro componente» suma otro a la misma hija.",
+    "Ya no sale el aviso de repetido cuando cambia la parte del marco o el sentido.",
+    "«30 días», «90 días», «Toda la planta» y varios encabezados ya no se parten en dos líneas.",
+    "Las gráficas «Tus últimos 7 días» y «Tendencia diaria» del inspector explican qué dicen hoy."
+   ]
+  },
   {
    "version": "2.30.4",
    "build": "202612211709",
@@ -24,24 +38,6 @@
     "Aviso «Falta reiniciar» con botón cuando la versión nueva ya está en el equipo.",
     "Al reiniciar se ve el avance y la pantalla se recarga sola.",
     "El centro de actualizaciones muestra la versión en funcionamiento, la publicada y qué trae cada una."
-   ]
-  },
-  {
-   "version": "2.30.2",
-   "build": "202612211709",
-   "date": "2026-12-21T17:09:35.435Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.30.2.zip",
-   "sha256": "56b7c5318f09d5644ed79f7100890f7798ca33cae53d414d9868416c08cd779d",
-   "bytes": 27732332,
-   "notes": [
-    "Si GitHub no responde o el canal está desactivado, el servidor busca la versión nueva en la carpeta update, al lado de la carpeta de la app (por ejemplo `C:\\\\Mademeco\\\\update` si la app está en `C:\\\\Mademeco\\\\ControlCalidad`). La crea si no existe; otra ubicación con `MM_UPDATE_DIR`.",
-    "Mismo camino de siempre: exige la firma y ensaya sobre una copia de los datos; nunca instala solo. El ZIP original no se toca.",
-    "Un archivo rechazado (a medio copiar, dañado o sin firma) no se vuelve a procesar mientras no cambie, y el motivo se ve en Actualizaciones › Firma y canal.",
-    "Funciona en instalaciones que ya tengan esta versión o una posterior.",
-    "En el nuevo registro, Turno y Área vuelven a ser listas desplegables: el diseño nuevo las mostraba como botones. Proceso ya era una lista. No cambia cómo se guarda.",
-    "Se corrige de paso un error silencioso al final de la capa de pasos (una variable que no existía).",
-    "Rutas para quien registra: el inspector (y los perfiles sin «Pedidos») recibía 403 al leer las rutas de trabajo y la app usaba sin avisar las de fábrica. Ahora las lee con «Registro de inspección · Ver»; cambiarlas sigue pidiendo «Pedidos · Modificar».",
-    "Descargas con permiso (seguridad): el Inspector podía descargar líneas, registros, no conformidades y acciones desde `/api/exports` porque la regla no exigía «Exportar datos». Ahora la exige; el menú oculta «Exportar datos» a quien no la tiene. Barrido de 18 rutas de descarga contra los 6 perfiles."
    ]
   }
  ]
