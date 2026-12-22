@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-22T15:21:52.803Z",
+ "actualizado": "2026-12-22T17:09:00.535Z",
  "versiones": [
+  {
+   "version": "2.31.0",
+   "build": "202612211709",
+   "date": "2026-12-22T17:09:00.535Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.31.0.zip",
+   "sha256": "4e022e4c01b5832b0c15eb39fa456e934473d2da28f86278c30daf182ecce5d5",
+   "bytes": 24420252,
+   "notes": [
+    "Cartera, Ficha y Despachos ya dicen lo mismo de cada pedido: un solo estado (sin inspeccionar, incompleta, no conforme, por liberar, liberada, despachada).",
+    "«Despachadas» cuenta solo lo realmente despachado; lo planificado aparece como «en preparación».",
+    "«Listo para despacho» exige la liberación de calidad de todas las hijas.",
+    "Nueva prueba que cruza las tres pantallas."
+   ]
+  },
   {
    "version": "2.30.6",
    "build": "202612211709",
@@ -24,18 +38,6 @@
     "Ya no sale el aviso de repetido cuando cambia la parte del marco o el sentido.",
     "«30 días», «90 días», «Toda la planta» y varios encabezados ya no se parten en dos líneas.",
     "Las gráficas «Tus últimos 7 días» y «Tendencia diaria» del inspector explican qué dicen hoy."
-   ]
-  },
-  {
-   "version": "2.30.4",
-   "build": "202612211709",
-   "date": "2026-12-21T20:08:44.059Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.30.4.zip",
-   "sha256": "b4423bdeada140c256a4f2e7dce0ccbcc7256a19bf84cf61ad5b3f62888e2520",
-   "bytes": 27736840,
-   "notes": [
-    "En «Firma y canal» la versión instalada ya dice «Al día».",
-    "El texto de la carpeta update ya no sale cortado."
    ]
   }
  ]
