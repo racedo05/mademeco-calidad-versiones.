@@ -1,6 +1,19 @@
 {
- "actualizado": "2026-12-23T11:57:27.732Z",
+ "actualizado": "2026-12-23T13:51:41.794Z",
  "versiones": [
+  {
+   "version": "2.34.1",
+   "build": "202612231337",
+   "date": "2026-12-23T13:51:41.794Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.34.1.zip",
+   "sha256": "048520774e7db1dd7e2228c6d8f49e1e323931f1e1e7e769b2cf55a2cbf93fa1",
+   "bytes": 24442773,
+   "notes": [
+    "La lista del ingreso trae todas las cuentas activas con su código, incluido el administrador; queda un solo campo «Usuario» en PC y tablet.",
+    "En Registro de pedidos, «Cargar O.P. o Excel» lee la Orden de Producción (FPP-068), hasta 20 archivos, y deja corregir las cantidades antes de guardar.",
+    "No cambia la base de datos; los registros y respaldos anteriores siguen sirviendo."
+   ]
+  },
   {
    "version": "2.33.0",
    "build": "202612231137",
@@ -25,18 +38,6 @@
     "En el ingreso, el usuario de planta se elige de una lista con su nombre; administración elige «Otro usuario» y escribe el suyo.",
     "La contraseña de las cuentas de planta pide mínimo 5 caracteres; gestión sigue con claves largas.",
     "El administrador puede ocultar la lista en Configuración → Seguridad."
-   ]
-  },
-  {
-   "version": "2.31.2",
-   "build": "202612211709",
-   "date": "2026-12-22T18:50:56.584Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.31.2.zip",
-   "sha256": "d6b8a40cd9b3da6455d2333125d7d3c09a2f44fafd22277b3078af610c021f00",
-   "bytes": 24421433,
-   "notes": [
-    "Las hijas de un pedido salen siempre en el mismo orden, con SQLite o con PostgreSQL.",
-    "Probada la app completa con PostgreSQL 18: pantallas, estado del pedido y arranque sin fallas."
    ]
   }
  ]
