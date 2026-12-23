@@ -1,6 +1,21 @@
 {
- "actualizado": "2026-12-23T21:03:46.223Z",
+ "actualizado": "2026-12-23T22:03:56.819Z",
  "versiones": [
+  {
+   "version": "2.37.0",
+   "build": "202612232144",
+   "date": "2026-12-23T22:03:56.819Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.37.0.zip",
+   "sha256": "718573a305c4afc03aa5575df07b51ae8bdc1c16839d6c9eee0300c472a426ed",
+   "bytes": 24563119,
+   "notes": [
+    "El plan de cada pedido sale de las fichas aprobadas: eliges los procesos y solo escribes lo que ese pedido pide distinto.",
+    "En el Registro hay una sola lista de controles, con lo especial del pedido marcado. Si una ficha cambia, el plan lo avisa y tú decides si lo actualizas.",
+    "La ficha permite marcar un control como Medida, con unidad y límites. De ahí sale el muestreo SPC.",
+    "Un plan editado ya no rige hasta aprobarse, y no se libera un pedido con el plan sin aprobar.",
+    "Planes y revisiones queda solo para consulta. Se puede instalar directamente sobre la 2.36.0."
+   ]
+  },
   {
    "version": "2.36.2",
    "build": "202612231555",
@@ -27,20 +42,6 @@
     "Aprueba el líder de calidad, que ve cada cambio con el antes y el ahora; gerencia aprueba como suplente.",
     "Cada registro guarda con qué versión de la ficha se inspeccionó, y las fichas se revisan cada 6 meses (plazo ajustable).",
     "Al instalar, lo que está en uso queda como la primera versión vigente. Los registros y respaldos anteriores siguen sirviendo."
-   ]
-  },
-  {
-   "version": "2.36.0",
-   "build": "202612231555",
-   "date": "2026-12-23T17:40:25.687Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.36.0.zip",
-   "sha256": "7ea34962cee6ac6a8b8e2439234b116e8e588151c4105ca39645b1a4c8909097",
-   "bytes": 24507731,
-   "notes": [
-    "Moldurera queda separada de Prensa: cada una con sus controles; los operarios y las causas quedan en las dos.",
-    "Fichas por área: agrega áreas y sus máquinas, procesos o puestos, con controles completos (contra qué, cada cuánto, no conformidades y qué hacer si falla).",
-    "Pasar controles a otra máquina con sus operarios, llenar un dato en varios y cargar el Excel de un área con vista previa.",
-    "Los registros y respaldos anteriores siguen sirviendo."
    ]
   }
  ]
