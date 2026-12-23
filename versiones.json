@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-23T18:22:38.312Z",
+ "actualizado": "2026-12-23T21:03:46.223Z",
  "versiones": [
+  {
+   "version": "2.36.2",
+   "build": "202612231555",
+   "date": "2026-12-23T21:03:46.223Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.36.2.zip",
+   "sha256": "eaf774543b236de89432fbf791907701f4a3d32d470971f7d447072272c3a255",
+   "bytes": 24535363,
+   "notes": [
+    "Aprobar fichas de proceso ahora es un privilegio que se da o se quita a cada persona, sin importar su perfil.",
+    "El administrador lo reparte en Planes de control, botón Quién aprueba. Rige de inmediato y no cambia los demás privilegios.",
+    "La pantalla dice por nombre quién aprueba y quién es suplente. El filtro ahora se llama Sin revisar.",
+    "Al instalar siguen aprobando el líder de calidad y gerencia como suplente. Se puede instalar directamente sobre la 2.36.0."
+   ]
+  },
   {
    "version": "2.36.1",
    "build": "202612231555",
@@ -26,20 +40,6 @@
     "Moldurera queda separada de Prensa: cada una con sus controles; los operarios y las causas quedan en las dos.",
     "Fichas por área: agrega áreas y sus máquinas, procesos o puestos, con controles completos (contra qué, cada cuánto, no conformidades y qué hacer si falla).",
     "Pasar controles a otra máquina con sus operarios, llenar un dato en varios y cargar el Excel de un área con vista previa.",
-    "Los registros y respaldos anteriores siguen sirviendo."
-   ]
-  },
-  {
-   "version": "2.35.1",
-   "build": "202612231555",
-   "date": "2026-12-23T16:53:42.676Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.35.1.zip",
-   "sha256": "101cb29e7f4157d1eaa5ecc9329a2e9cdf527bad805ed1b38266e520f882be32",
-   "bytes": 24468380,
-   "notes": [
-    "La lista del ingreso se actualiza sola en todas las pantallas al crear, editar, activar o desactivar un usuario.",
-    "Personal: nivel de habilitación por proceso, líder propio por proceso o turno, historia de cada persona y una sola área a la vista.",
-    "Ficha de proceso más ordenada. Un operario no habilitado ya no impide guardar: la app avisa y pide el motivo.",
     "Los registros y respaldos anteriores siguen sirviendo."
    ]
   }
