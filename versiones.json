@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-23T13:51:41.794Z",
+ "actualizado": "2026-12-23T16:53:42.676Z",
  "versiones": [
+  {
+   "version": "2.35.1",
+   "build": "202612231555",
+   "date": "2026-12-23T16:53:42.676Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.35.1.zip",
+   "sha256": "101cb29e7f4157d1eaa5ecc9329a2e9cdf527bad805ed1b38266e520f882be32",
+   "bytes": 24468380,
+   "notes": [
+    "La lista del ingreso se actualiza sola en todas las pantallas al crear, editar, activar o desactivar un usuario.",
+    "Personal: nivel de habilitación por proceso, líder propio por proceso o turno, historia de cada persona y una sola área a la vista.",
+    "Ficha de proceso más ordenada. Un operario no habilitado ya no impide guardar: la app avisa y pide el motivo.",
+    "Los registros y respaldos anteriores siguen sirviendo."
+   ]
+  },
   {
    "version": "2.34.1",
    "build": "202612231337",
@@ -25,19 +39,6 @@
     "En el registro, el botón «Subinspección» anexa los componentes (marco, moldura, puerta) dentro de la línea de la hija, numerados 1.2, 1.3…",
     "La ficha del pedido muestra la secuencia de componentes de cada hija.",
     "Los registros anteriores y los respaldos siguen sirviendo."
-   ]
-  },
-  {
-   "version": "2.32.0",
-   "build": "202612211709",
-   "date": "2026-12-22T19:28:04.836Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.32.0.zip",
-   "sha256": "ac36b7e4be4684f73185c29f527af661625e93336357c310c6b78a954e3a7063",
-   "bytes": 24426000,
-   "notes": [
-    "En el ingreso, el usuario de planta se elige de una lista con su nombre; administración elige «Otro usuario» y escribe el suyo.",
-    "La contraseña de las cuentas de planta pide mínimo 5 caracteres; gestión sigue con claves largas.",
-    "El administrador puede ocultar la lista en Configuración → Seguridad."
    ]
   }
  ]
