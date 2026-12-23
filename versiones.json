@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-23T17:40:25.687Z",
+ "actualizado": "2026-12-23T18:22:38.312Z",
  "versiones": [
+  {
+   "version": "2.36.1",
+   "build": "202612231555",
+   "date": "2026-12-23T18:22:38.312Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.36.1.zip",
+   "sha256": "d10232c3ba13b514ee3b3ff99d670630617ec0a646dae9e88da3d207fb34e870",
+   "bytes": 24531940,
+   "notes": [
+    "Las fichas de proceso se aprueban por versiones: lo que se edita es un borrador y el Registro usa la última versión aprobada.",
+    "Aprueba el líder de calidad, que ve cada cambio con el antes y el ahora; gerencia aprueba como suplente.",
+    "Cada registro guarda con qué versión de la ficha se inspeccionó, y las fichas se revisan cada 6 meses (plazo ajustable).",
+    "Al instalar, lo que está en uso queda como la primera versión vigente. Los registros y respaldos anteriores siguen sirviendo."
+   ]
+  },
   {
    "version": "2.36.0",
    "build": "202612231555",
@@ -27,19 +41,6 @@
     "Personal: nivel de habilitación por proceso, líder propio por proceso o turno, historia de cada persona y una sola área a la vista.",
     "Ficha de proceso más ordenada. Un operario no habilitado ya no impide guardar: la app avisa y pide el motivo.",
     "Los registros y respaldos anteriores siguen sirviendo."
-   ]
-  },
-  {
-   "version": "2.34.1",
-   "build": "202612231337",
-   "date": "2026-12-23T13:51:41.794Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.34.1.zip",
-   "sha256": "048520774e7db1dd7e2228c6d8f49e1e323931f1e1e7e769b2cf55a2cbf93fa1",
-   "bytes": 24442773,
-   "notes": [
-    "La lista del ingreso trae todas las cuentas activas con su código, incluido el administrador; queda un solo campo «Usuario» en PC y tablet.",
-    "En Registro de pedidos, «Cargar O.P. o Excel» lee la Orden de Producción (FPP-068), hasta 20 archivos, y deja corregir las cantidades antes de guardar.",
-    "No cambia la base de datos; los registros y respaldos anteriores siguen sirviendo."
    ]
   }
  ]
