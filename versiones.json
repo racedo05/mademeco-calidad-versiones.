@@ -1,6 +1,21 @@
 {
- "actualizado": "2026-12-24T15:02:15.401Z",
+ "actualizado": "2026-12-24T17:44:53.739Z",
  "versiones": [
+  {
+   "version": "2.40.0",
+   "build": "202612241705",
+   "date": "2026-12-24T17:44:53.739Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.40.0.zip",
+   "sha256": "4dfa8ba322d56b454466c31b6778641afe22d094bf411f935ca939b4df58f1ee",
+   "bytes": 24687894,
+   "notes": [
+    "«Qué está pasando»: el Resumen y el Tablero dicen dónde se concentran las fallas, por qué y qué hacer primero.",
+    "No conformidades por gravedad (crítica, mayor o menor), con lo vencido y lo más grave primero; la foto es opcional.",
+    "Asistente nuevo: muestra qué entendió, responde con los folios de respaldo y dice cuando no sabe.",
+    "Menú más ordenado, ocho temas de color y pantallas alineadas en computador y tableta.",
+    "Incluye todo lo de la 2.38.0 a la 2.39.1. Se puede instalar directamente sobre la 2.36.2."
+   ]
+  },
   {
    "version": "2.39.1",
    "build": "202612240436",
@@ -29,21 +44,6 @@
     "Las gráficas de Inicio y Análisis se verificaron contra los folios; varias cifras cambian porque antes se contaban unidades de más.",
     "Diseño y Áreas comunes pasan a ser criterios de revisión, no áreas.",
     "Corrige permisos. Se puede instalar directamente sobre la 2.36.2."
-   ]
-  },
-  {
-   "version": "2.37.0",
-   "build": "202612232144",
-   "date": "2026-12-23T22:03:56.819Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.37.0.zip",
-   "sha256": "718573a305c4afc03aa5575df07b51ae8bdc1c16839d6c9eee0300c472a426ed",
-   "bytes": 24563119,
-   "notes": [
-    "El plan de cada pedido sale de las fichas aprobadas: eliges los procesos y solo escribes lo que ese pedido pide distinto.",
-    "En el Registro hay una sola lista de controles, con lo especial del pedido marcado. Si una ficha cambia, el plan lo avisa y tú decides si lo actualizas.",
-    "La ficha permite marcar un control como Medida, con unidad y límites. De ahí sale el muestreo SPC.",
-    "Un plan editado ya no rige hasta aprobarse, y no se libera un pedido con el plan sin aprobar.",
-    "Planes y revisiones queda solo para consulta. Se puede instalar directamente sobre la 2.36.0."
    ]
   }
  ]
