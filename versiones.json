@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-23T22:03:56.819Z",
+ "actualizado": "2026-12-24T03:59:46.739Z",
  "versiones": [
+  {
+   "version": "2.39.0",
+   "build": "202612240329",
+   "date": "2026-12-24T03:59:46.739Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.39.0.zip",
+   "sha256": "bc97724549081f4a51083af269c76c9dccd16390b6c5356f1e5b310c65d8267a",
+   "bytes": 24634318,
+   "notes": [
+    "Nuevo interruptor «Instalar sola de noche» en Actualizaciones: las versiones firmadas se instalan de madrugada, con ensayo, respaldo y vuelta atrás.",
+    "Sistemas puede dejarlo activado con «Actualizar sola de noche (sistemas).bat».",
+    "Toda la app usa la hora de la planta y el folio toma la hora del servidor.",
+    "Las gráficas de Inicio y Análisis se verificaron contra los folios; varias cifras cambian porque antes se contaban unidades de más.",
+    "Diseño y Áreas comunes pasan a ser criterios de revisión, no áreas.",
+    "Corrige permisos. Se puede instalar directamente sobre la 2.36.2."
+   ]
+  },
   {
    "version": "2.37.0",
    "build": "202612232144",
@@ -28,20 +44,6 @@
     "El administrador lo reparte en Planes de control, botón Quién aprueba. Rige de inmediato y no cambia los demás privilegios.",
     "La pantalla dice por nombre quién aprueba y quién es suplente. El filtro ahora se llama Sin revisar.",
     "Al instalar siguen aprobando el líder de calidad y gerencia como suplente. Se puede instalar directamente sobre la 2.36.0."
-   ]
-  },
-  {
-   "version": "2.36.1",
-   "build": "202612231555",
-   "date": "2026-12-23T18:22:38.312Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.36.1.zip",
-   "sha256": "d10232c3ba13b514ee3b3ff99d670630617ec0a646dae9e88da3d207fb34e870",
-   "bytes": 24531940,
-   "notes": [
-    "Las fichas de proceso se aprueban por versiones: lo que se edita es un borrador y el Registro usa la última versión aprobada.",
-    "Aprueba el líder de calidad, que ve cada cambio con el antes y el ahora; gerencia aprueba como suplente.",
-    "Cada registro guarda con qué versión de la ficha se inspeccionó, y las fichas se revisan cada 6 meses (plazo ajustable).",
-    "Al instalar, lo que está en uso queda como la primera versión vigente. Los registros y respaldos anteriores siguen sirviendo."
    ]
   }
  ]
