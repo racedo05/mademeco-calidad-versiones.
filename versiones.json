@@ -1,6 +1,21 @@
 {
- "actualizado": "2026-12-24T17:44:53.739Z",
+ "actualizado": "2026-12-25T23:39:36.675Z",
  "versiones": [
+  {
+   "version": "2.41.0",
+   "build": "202612252325",
+   "date": "2026-12-25T23:39:36.675Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.41.0.zip",
+   "sha256": "7fe4a380fe50b764ec2f57bcfa148cfbf95b1fc07db3badcb30117de07f4bbad",
+   "bytes": 24735816,
+   "notes": [
+    "Inspección de materiales: los criterios de materia prima de la planta, con medidas, tolerancias y qué se hará con lo que no cumple.",
+    "Personal: una sola ventana para agregar una o varias personas, y para elegir líder y suplente.",
+    "Usuarios: se le puede dar cuenta a quien ya está en Personal, sin crearlo dos veces.",
+    "Centro de configuración: primero lo que falta resolver. Registro y Programación, más ordenados.",
+    "Incluye las correcciones de la 2.40.1. Se puede instalar directamente sobre la 2.36.2."
+   ]
+  },
   {
    "version": "2.40.0",
    "build": "202612241705",
@@ -28,22 +43,6 @@
     "La pantalla de Actualizaciones dice si la versión se instala sola, se puede programar o es a mano, y por qué.",
     "Incluye lo de la 2.39.0: interruptor «Instalar sola de noche», hora de la planta en toda la app y gráficas verificadas contra los folios.",
     "Se puede instalar directamente sobre la 2.36.2."
-   ]
-  },
-  {
-   "version": "2.39.0",
-   "build": "202612240329",
-   "date": "2026-12-24T03:59:46.739Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.39.0.zip",
-   "sha256": "bc97724549081f4a51083af269c76c9dccd16390b6c5356f1e5b310c65d8267a",
-   "bytes": 24634318,
-   "notes": [
-    "Nuevo interruptor «Instalar sola de noche» en Actualizaciones: las versiones firmadas se instalan de madrugada, con ensayo, respaldo y vuelta atrás.",
-    "Sistemas puede dejarlo activado con «Actualizar sola de noche (sistemas).bat».",
-    "Toda la app usa la hora de la planta y el folio toma la hora del servidor.",
-    "Las gráficas de Inicio y Análisis se verificaron contra los folios; varias cifras cambian porque antes se contaban unidades de más.",
-    "Diseño y Áreas comunes pasan a ser criterios de revisión, no áreas.",
-    "Corrige permisos. Se puede instalar directamente sobre la 2.36.2."
    ]
   }
  ]
