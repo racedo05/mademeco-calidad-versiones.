@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-28T15:21:08.298Z",
+ "actualizado": "2026-12-29T20:29:54.274Z",
  "versiones": [
+  {
+   "version": "2.45.0",
+   "build": "202612292020",
+   "date": "2026-12-29T20:20:36.000Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.45.0.zip",
+   "sha256": "e7b5b0ec524c761b3573e58c9b3bfd02d614966bd4840752e0f6b03c0e55034b",
+   "bytes": 25012256,
+   "notes": [
+    "Reinspecciones y reprocesos: escribe el pedido, toca la hija y mira qué pasó y cuántas unidades faltan.",
+    "Cambia una regla: una reinspección libera solo las unidades que salieron bien, no el folio completo.",
+    "Pintura: Preparación y Acabado se registran a la vez en la misma hija.",
+    "El defecto se anota solo en la ventana. La foto es opcional y la decide el inspector.",
+    "Tablero, Resumen e Indicadores dicen qué pasó, si es normal y qué hacer primero, con calendario para elegir el periodo.",
+    "Incluye la 2.44.0: folio por etapas y permisos más estrictos. Se puede instalar directamente sobre la 2.43.0."
+   ]
+  },
   {
    "version": "2.43.0",
    "build": "202612281507",
@@ -29,21 +45,6 @@
     "Actualizaciones: si el computador se apaga durante el ensayo, se retoma solo.",
     "Fichas de materiales: lo que se revisa en cada material se cambia, se ordena y se aprueba en la app.",
     "Incluye la 2.42.0. Se puede instalar directamente sobre la 2.36.2."
-   ]
-  },
-  {
-   "version": "2.41.0",
-   "build": "202612252325",
-   "date": "2026-12-25T23:39:36.675Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.41.0.zip",
-   "sha256": "7fe4a380fe50b764ec2f57bcfa148cfbf95b1fc07db3badcb30117de07f4bbad",
-   "bytes": 24735816,
-   "notes": [
-    "Inspección de materiales: los criterios de materia prima de la planta, con medidas, tolerancias y qué se hará con lo que no cumple.",
-    "Personal: una sola ventana para agregar una o varias personas, y para elegir líder y suplente.",
-    "Usuarios: se le puede dar cuenta a quien ya está en Personal, sin crearlo dos veces.",
-    "Centro de configuración: primero lo que falta resolver. Registro y Programación, más ordenados.",
-    "Incluye las correcciones de la 2.40.1. Se puede instalar directamente sobre la 2.36.2."
    ]
   }
  ]
