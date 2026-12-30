@@ -1,6 +1,22 @@
 {
- "actualizado": "2026-12-29T20:29:54.274Z",
+ "actualizado": "2026-12-30T04:00:24.423Z",
  "versiones": [
+  {
+   "version": "2.45.1",
+   "build": "202612292032",
+   "date": "2026-12-30T01:32:01.000Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.45.1.zip",
+   "sha256": "d9d0814ed5dc9eeec0e557734aa680e3db9ee7699be8665ef476a087782ea040",
+   "bytes": 25089309,
+   "notes": [
+    "La casilla de reinspección queda siempre a la vista en el registro.",
+    "Pintura: Preparación y Pintura en dos pestañas, criterios por grupos y causas recomendadas para cada criterio.",
+    "Si no hay operario para anotar, se elige «No se sabe quién fue» y el registro cierra completo.",
+    "Hoja del registro y panel del inspector más compactos, con calendario y sus registros por terminar.",
+    "Seguimiento de inspectores por fechas: pedidos, piezas, no conformidades y lo que falta corregir.",
+    "Avisos agrupados por tema."
+   ]
+  },
   {
    "version": "2.45.0",
    "build": "202612292020",
@@ -30,21 +46,6 @@
     "Si el disco del router no contesta, la aplicación ya no se detiene.",
     "Actualizaciones: una sola tarjeta dice qué versión tienes, si está bien y qué hacer.",
     "Incluye la 2.42.1, con el arreglo del código de seguridad. Se puede instalar directamente sobre la 2.36.2."
-   ]
-  },
-  {
-   "version": "2.42.1",
-   "build": "202612281253",
-   "date": "2026-12-28T13:12:17.024Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.42.1.zip",
-   "sha256": "59f39789e609bf0ba13917db5ddb2fb8343ce1d2e2a4068d849cedb5579550bb",
-   "bytes": 24769498,
-   "notes": [
-    "Código de seguridad: el QR ya no cambia solo y, si un código no sirve, la app dice por qué.",
-    "La ventana «Vuelve a ingresar» ya pide el código de seguridad.",
-    "Actualizaciones: si el computador se apaga durante el ensayo, se retoma solo.",
-    "Fichas de materiales: lo que se revisa en cada material se cambia, se ordena y se aprueba en la app.",
-    "Incluye la 2.42.0. Se puede instalar directamente sobre la 2.36.2."
    ]
   }
  ]
