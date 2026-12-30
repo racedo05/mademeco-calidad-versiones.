@@ -1,6 +1,21 @@
 {
- "actualizado": "2026-12-30T04:00:24.423Z",
+ "actualizado": "2026-12-30T14:12:03.371Z",
  "versiones": [
+  {
+   "version": "2.45.2",
+   "build": "202612300901",
+   "date": "2026-12-30T14:01:32.000Z",
+   "file": "paquetes/ControlCalidadMademeco_v2.45.2.zip",
+   "sha256": "52a7b00af3d1b6431e64ed4ee695a9fb4c15e935c8803299ef06f26b7ce32e01",
+   "bytes": 25098947,
+   "notes": [
+    "Folios: Auto y Detallada muestran un folio por renglón, completos en la pantalla y con el encabezado siempre a la vista.",
+    "Detallada dice qué criterio no cumple, en palabras, y cuántas unidades; con más ancho, también el inspector.",
+    "Al volver de una gráfica o de un folio, la pantalla queda en el mismo lugar.",
+    "La app abre más rápido en las tabletas.",
+    "Corregido: salir de Mi perfil antes de que cargara dejaba un error."
+   ]
+  },
   {
    "version": "2.45.1",
    "build": "202612292032",
@@ -31,21 +46,6 @@
     "El defecto se anota solo en la ventana. La foto es opcional y la decide el inspector.",
     "Tablero, Resumen e Indicadores dicen qué pasó, si es normal y qué hacer primero, con calendario para elegir el periodo.",
     "Incluye la 2.44.0: folio por etapas y permisos más estrictos. Se puede instalar directamente sobre la 2.43.0."
-   ]
-  },
-  {
-   "version": "2.43.0",
-   "build": "202612281507",
-   "date": "2026-12-28T15:21:08.298Z",
-   "file": "paquetes/ControlCalidadMademeco_v2.43.0.zip",
-   "sha256": "d034c76114d9c3d7181c2b9aca49aa4d4f3d45d781865b6f2d7ac87c01efe18a",
-   "bytes": 24830459,
-   "notes": [
-    "Copias fuera del computador: un asistente muestra los discos, recomienda uno y lo prueba antes de guardar.",
-    "Si se corta la red, la copia continúa donde quedó y se sigue intentando durante 7 días.",
-    "Si el disco del router no contesta, la aplicación ya no se detiene.",
-    "Actualizaciones: una sola tarjeta dice qué versión tienes, si está bien y qué hacer.",
-    "Incluye la 2.42.1, con el arreglo del código de seguridad. Se puede instalar directamente sobre la 2.36.2."
    ]
   }
  ]
